@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- Página de Inicio y Ecosistema Integral -->
+  <url>
+    <loc>https://iagentedigital.netlify.app/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <!-- Servicios Especializados B2B -->
+  <url>
+    <loc>https://iagentedigital.netlify.app/#servicios</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Comparativa Problema vs Solución -->
+  <url>
+    <loc>https://iagentedigital.netlify.app/#comparativa</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Metodología Ágil en 14 Días -->
+  <url>
+    <loc>https://iagentedigital.netlify.app/#metodologia</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Prueba Social y Casos de Éxito -->
+  <url>
+    <loc>https://iagentedigital.netlify.app/#casos</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Política de Privacidad -->
+  <url>
+    <loc>https://iagentedigital.netlify.app/privacidad</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+</urlset>
